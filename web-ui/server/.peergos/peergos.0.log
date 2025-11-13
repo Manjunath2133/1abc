@@ -1,0 +1,300 @@
+Nov 14, 2025 12:33:31 AM peergos.server.crypto.hash.ScryptJava hashToKeyBytes
+INFO: Scrypt hashing took: 341 mS
+Nov 14, 2025 12:33:33 AM peergos.server.crypto.hash.ScryptJava hashToKeyBytes
+INFO: Scrypt hashing took: 322 mS
+Nov 14, 2025 12:33:33 AM peergos.server.crypto.hash.ScryptJava hashToKeyBytes
+INFO: Scrypt hashing took: 306 mS
+Nov 14, 2025 12:33:33 AM peergos.server.AggregatedMetrics startExporter
+INFO: Starting metrics server at localhost:8001
+Nov 14, 2025 12:33:33 AM peergos.server.storage.MetadataCachingStorage updateMetadataStoreIfEmpty
+INFO: Populating block metadata db..
+Nov 14, 2025 12:33:33 AM peergos.server.storage.CidVersionInfiniFilter build
+INFO: Using infini filter of initial size 0.265625 MiB
+Nov 14, 2025 12:33:34 AM peergos.server.crypto.hash.ScryptJava hashToKeyBytes
+INFO: Scrypt hashing took: 304 mS
+Nov 14, 2025 12:33:34 AM peergos.server.corenode.IpfsCoreNode initialize
+INFO: Initializing PKI from root EMPTY
+Nov 14, 2025 12:33:34 AM peergos.server.corenode.IpfsCoreNode updateAllMappings
+INFO: Updating pki to new tree root EMPTY
+Nov 14, 2025 12:33:34 AM peergos.server.corenode.IpfsCoreNode updateAllMappings
+INFO: Updating pki to new tree root EMPTY
+Nov 14, 2025 12:33:34 AM peergos.server.space.SpaceCheckingKeyFilter update
+INFO: Checking for updated usage for users...
+Nov 14, 2025 12:33:34 AM peergos.server.space.SpaceCheckingKeyFilter update
+INFO: Checking for updated mutable pointers...
+Nov 14, 2025 12:33:34 AM peergos.server.space.SpaceCheckingKeyFilter update
+INFO: 2025-11-14T00:33:34.144750 Finished updating space usage for all usernames in 0 s
+Nov 14, 2025 12:33:34 AM peergos.server.UserService initAndStart
+INFO: Starting local Peergos server at: localhost:8000
+Nov 14, 2025 12:33:34 AM peergos.server.UserService initAndStart
+INFO: Using webroot from local file system: Optional[webroot]
+Nov 14, 2025 12:33:34 AM peergos.server.UserService initAndStart
+INFO: Starting local Peergos server at: localhost:8003
+Nov 14, 2025 12:33:34 AM peergos.server.UserService initAndStart
+INFO: Using webroot from local file system: Optional[webroot]
+Nov 14, 2025 12:33:34 AM peergos.server.space.SpaceCheckingKeyFilter calculateUsage
+INFO: Calculating space usage for 0 local users...
+Nov 14, 2025 12:33:34 AM peergos.server.space.SpaceCheckingKeyFilter calculateUsage
+INFO: Finished calculating space usage for 0 local users in 0s
+Nov 14, 2025 12:33:34 AM peergos.server.net.CoreNodeHandler handle
+INFO: Corenode server handled getUsernamesGzip request in: 7 mS
+Nov 14, 2025 12:33:34 AM peergos.server.net.StorageHandler handle
+INFO: DHT Handler handled blockstore/props query in: 1 mS 
+Nov 14, 2025 12:33:34 AM peergos.server.net.StorageHandler handle
+INFO: DHT Handler handled ids query in: 0 mS 
+Nov 14, 2025 12:33:34 AM peergos.server.crypto.hash.ScryptJava hashToKeyBytes
+INFO: Scrypt hashing took: 337 mS
+Nov 14, 2025 12:33:34 AM peergos.server.net.CoreNodeHandler handle
+INFO: Corenode server handled getChain request in: 0 mS
+Nov 14, 2025 12:33:34 AM peergos.server.crypto.hash.ScryptJava hashToKeyBytes
+INFO: Scrypt hashing took: 308 mS
+Nov 14, 2025 12:33:34 AM peergos.shared.user.UserContext lambda$signUpGeneral$17
+INFO: Creating user's root directory
+Nov 14, 2025 12:33:34 AM peergos.shared.user.UserContext createEntryDirectory
+INFO: Random User generation took 1 mS
+Nov 14, 2025 12:33:34 AM peergos.shared.user.UserContext createEntryDirectory
+INFO: Random keys generation took 1 mS
+Nov 14, 2025 12:33:34 AM peergos.shared.user.UserContext lambda$createEntryDirectory$6
+INFO: Uploading entry point directory
+Nov 14, 2025 12:33:34 AM peergos.shared.user.UserContext lambda$createEntryDirectory$9
+INFO: Uploading root dir metadata took 11 mS
+Nov 14, 2025 12:33:34 AM peergos.shared.user.UserContext lambda$signUpGeneral$18
+INFO: Creating root directory took 24 mS
+Nov 14, 2025 12:33:34 AM peergos.shared.user.UserContext lambda$time$0
+INFO: Proof of work took 0ms
+Nov 14, 2025 12:33:34 AM peergos.server.space.SpaceCheckingKeyFilter processMutablePointerEvent
+INFO: Calculating change in used space for (z59vuwzfFDosPhRi2hikmthvyptYMn65oLu19FAeAYh1AVDHQj14vNh, z59vuwzfFDosPhRi2hikmthvyptYMn65oLu19FAeAYh1AVDHQj14vNh) took 0mS
+Nov 14, 2025 12:33:34 AM peergos.server.space.SpaceCheckingKeyFilter processMutablePointerEvent
+INFO: Calculating change in used space for (z59vuwzfFDosPhRi2hikmthvyptYMn65oLu19FAeAYh1AVDHQj14vNh, z59vuwzfFDoquHqcFCrUQX95SotstmXJpEVkbFWGeoeEub4Af7Epi16) took 0mS
+Nov 14, 2025 12:33:34 AM peergos.server.space.SpaceCheckingKeyFilter processMutablePointerEvent
+INFO: Updated usage for (z59vuwzfFDosPhRi2hikmthvyptYMn65oLu19FAeAYh1AVDHQj14vNh, z59vuwzfFDoquHqcFCrUQX95SotstmXJpEVkbFWGeoeEub4Af7Epi16) from 0, adding 19362
+Nov 14, 2025 12:33:34 AM peergos.server.space.SpaceCheckingKeyFilter processMutablePointerEvent
+INFO: Updated usage for (z59vuwzfFDosPhRi2hikmthvyptYMn65oLu19FAeAYh1AVDHQj14vNh, z59vuwzfFDosPhRi2hikmthvyptYMn65oLu19FAeAYh1AVDHQj14vNh) from 0, adding 2058
+Nov 14, 2025 12:33:34 AM peergos.server.net.CoreNodeHandler handle
+INFO: Corenode server handled signup request in: 49 mS
+Nov 14, 2025 12:33:34 AM peergos.server.net.CoreNodeHandler handle
+INFO: Corenode server handled getPublicKey request in: 0 mS
+Nov 14, 2025 12:33:34 AM peergos.server.net.MutationHandler handle
+INFO: Mutable pointers server handled getPointer request in: 0 mS
+Nov 14, 2025 12:33:34 AM peergos.server.net.StorageHandler handle
+INFO: DHT Handler handled block/get query in: 1 mS z59vuwzfFDosPhRi2hikmthvyptYMn65oLu19FAeAYh1AVDHQj14vNh
+Nov 14, 2025 12:33:35 AM peergos.server.net.MutationHandler handle
+INFO: Mutable pointers server handled getPointer request in: 1 mS
+Nov 14, 2025 12:33:35 AM peergos.server.net.StorageHandler handle
+INFO: DHT Handler handled block/get query in: 1 mS z59vuwzfFDosPhRi2hikmthvyptYMn65oLu19FAeAYh1AVDHQj14vNh
+Nov 14, 2025 12:33:35 AM peergos.server.net.StorageHandler handle
+INFO: DHT Handler handled champ/get/bulk query in: 4 mS z59vuwzfFDosPhRi2hikmthvyptYMn65oLu19FAeAYh1AVDHQj14vNh
+Nov 14, 2025 12:33:35 AM peergos.server.net.StorageHandler handle
+INFO: DHT Handler handled champ/get/bulk query in: 0 mS z59vuwzfFDosPhRi2hikmthvyptYMn65oLu19FAeAYh1AVDHQj14vNh
+Nov 14, 2025 12:33:35 AM peergos.server.net.StorageHandler handle
+INFO: DHT Handler handled transaction/start query in: 0 mS z59vuwzfFDosPhRi2hikmthvyptYMn65oLu19FAeAYh1AVDHQj14vNh
+Nov 14, 2025 12:33:35 AM peergos.server.net.StorageHandler handle
+INFO: DHT Handler handled block/put query in: 7 mS z59vuwzfFDosPhRi2hikmthvyptYMn65oLu19FAeAYh1AVDHQj14vNh
+Nov 14, 2025 12:33:35 AM peergos.server.net.StorageHandler handle
+INFO: DHT Handler handled block/put query in: 8 mS z59vuwzfFDosPhRi2hikmthvyptYMn65oLu19FAeAYh1AVDHQj14vNh
+Nov 14, 2025 12:33:35 AM peergos.server.net.StorageHandler handle
+INFO: DHT Handler handled block/put query in: 8 mS z59vuwzfFDosPhRi2hikmthvyptYMn65oLu19FAeAYh1AVDHQj14vNh
+Nov 14, 2025 12:33:35 AM peergos.server.net.StorageHandler handle
+INFO: DHT Handler handled block/put query in: 9 mS z59vuwzfFDosPhRi2hikmthvyptYMn65oLu19FAeAYh1AVDHQj14vNh
+Nov 14, 2025 12:33:35 AM peergos.server.net.MutationHandler handle
+INFO: Mutable pointers server handled setPointer request in: 9 mS
+Nov 14, 2025 12:33:35 AM peergos.server.space.SpaceCheckingKeyFilter processMutablePointerEvent
+INFO: Calculating change in used space for (z59vuwzfFDosPhRi2hikmthvyptYMn65oLu19FAeAYh1AVDHQj14vNh, z59vuwzfFDoquHqcFCrUQX95SotstmXJpEVkbFWGeoeEub4Af7Epi16) took 2mS
+Nov 14, 2025 12:33:35 AM peergos.server.net.StorageHandler handle
+INFO: DHT Handler handled transaction/close query in: 1 mS z59vuwzfFDosPhRi2hikmthvyptYMn65oLu19FAeAYh1AVDHQj14vNh
+Nov 14, 2025 12:33:35 AM peergos.server.space.SpaceCheckingKeyFilter processMutablePointerEvent
+INFO: Updated usage for (z59vuwzfFDosPhRi2hikmthvyptYMn65oLu19FAeAYh1AVDHQj14vNh, z59vuwzfFDoquHqcFCrUQX95SotstmXJpEVkbFWGeoeEub4Af7Epi16) from 19362, adding 4837
+Nov 14, 2025 12:33:35 AM peergos.server.net.StorageHandler handle
+INFO: DHT Handler handled champ/get/bulk query in: 1 mS z59vuwzfFDosPhRi2hikmthvyptYMn65oLu19FAeAYh1AVDHQj14vNh
+Nov 14, 2025 12:33:35 AM peergos.server.net.StorageHandler handle
+INFO: DHT Handler handled champ/get/bulk query in: 0 mS z59vuwzfFDosPhRi2hikmthvyptYMn65oLu19FAeAYh1AVDHQj14vNh
+Nov 14, 2025 12:33:35 AM peergos.server.net.StorageHandler handle
+INFO: DHT Handler handled champ/get/bulk query in: 0 mS z59vuwzfFDosPhRi2hikmthvyptYMn65oLu19FAeAYh1AVDHQj14vNh
+Nov 14, 2025 12:33:35 AM peergos.server.net.StorageHandler handle
+INFO: DHT Handler handled transaction/start query in: 0 mS z59vuwzfFDosPhRi2hikmthvyptYMn65oLu19FAeAYh1AVDHQj14vNh
+Nov 14, 2025 12:33:35 AM peergos.server.net.StorageHandler handle
+INFO: DHT Handler handled block/put query in: 6 mS z59vuwzfFDosPhRi2hikmthvyptYMn65oLu19FAeAYh1AVDHQj14vNh
+Nov 14, 2025 12:33:35 AM peergos.server.net.StorageHandler handle
+INFO: DHT Handler handled block/put query in: 6 mS z59vuwzfFDosPhRi2hikmthvyptYMn65oLu19FAeAYh1AVDHQj14vNh
+Nov 14, 2025 12:33:35 AM peergos.server.net.StorageHandler handle
+INFO: DHT Handler handled block/put query in: 6 mS z59vuwzfFDosPhRi2hikmthvyptYMn65oLu19FAeAYh1AVDHQj14vNh
+Nov 14, 2025 12:33:35 AM peergos.server.net.StorageHandler handle
+INFO: DHT Handler handled block/put query in: 7 mS z59vuwzfFDosPhRi2hikmthvyptYMn65oLu19FAeAYh1AVDHQj14vNh
+Nov 14, 2025 12:33:35 AM peergos.server.net.MutationHandler handle
+INFO: Mutable pointers server handled setPointer request in: 7 mS
+Nov 14, 2025 12:33:35 AM peergos.server.space.SpaceCheckingKeyFilter processMutablePointerEvent
+INFO: Calculating change in used space for (z59vuwzfFDosPhRi2hikmthvyptYMn65oLu19FAeAYh1AVDHQj14vNh, z59vuwzfFDoquHqcFCrUQX95SotstmXJpEVkbFWGeoeEub4Af7Epi16) took 1mS
+Nov 14, 2025 12:33:35 AM peergos.server.net.StorageHandler handle
+INFO: DHT Handler handled transaction/close query in: 1 mS z59vuwzfFDosPhRi2hikmthvyptYMn65oLu19FAeAYh1AVDHQj14vNh
+Nov 14, 2025 12:33:35 AM peergos.server.space.SpaceCheckingKeyFilter processMutablePointerEvent
+INFO: Updated usage for (z59vuwzfFDosPhRi2hikmthvyptYMn65oLu19FAeAYh1AVDHQj14vNh, z59vuwzfFDoquHqcFCrUQX95SotstmXJpEVkbFWGeoeEub4Af7Epi16) from 24199, adding 4772
+Nov 14, 2025 12:33:35 AM peergos.server.net.StorageHandler handle
+INFO: DHT Handler handled transaction/start query in: 1 mS z59vuwzfFDosPhRi2hikmthvyptYMn65oLu19FAeAYh1AVDHQj14vNh
+Nov 14, 2025 12:33:35 AM peergos.server.net.StorageHandler handle
+INFO: DHT Handler handled block/put query in: 5 mS z59vuwzfFDosPhRi2hikmthvyptYMn65oLu19FAeAYh1AVDHQj14vNh
+Nov 14, 2025 12:33:35 AM peergos.server.net.StorageHandler handle
+INFO: DHT Handler handled block/put query in: 5 mS z59vuwzfFDosPhRi2hikmthvyptYMn65oLu19FAeAYh1AVDHQj14vNh
+Nov 14, 2025 12:33:35 AM peergos.server.net.StorageHandler handle
+INFO: DHT Handler handled block/put query in: 6 mS z59vuwzfFDosPhRi2hikmthvyptYMn65oLu19FAeAYh1AVDHQj14vNh
+Nov 14, 2025 12:33:35 AM peergos.server.net.StorageHandler handle
+INFO: DHT Handler handled block/put query in: 7 mS z59vuwzfFDosPhRi2hikmthvyptYMn65oLu19FAeAYh1AVDHQj14vNh
+Nov 14, 2025 12:33:35 AM peergos.server.net.MutationHandler handle
+INFO: Mutable pointers server handled setPointer request in: 7 mS
+Nov 14, 2025 12:33:35 AM peergos.server.space.SpaceCheckingKeyFilter processMutablePointerEvent
+INFO: Calculating change in used space for (z59vuwzfFDosPhRi2hikmthvyptYMn65oLu19FAeAYh1AVDHQj14vNh, z59vuwzfFDoquHqcFCrUQX95SotstmXJpEVkbFWGeoeEub4Af7Epi16) took 0mS
+Nov 14, 2025 12:33:35 AM peergos.server.net.StorageHandler handle
+INFO: DHT Handler handled transaction/close query in: 0 mS z59vuwzfFDosPhRi2hikmthvyptYMn65oLu19FAeAYh1AVDHQj14vNh
+Nov 14, 2025 12:33:35 AM peergos.server.space.SpaceCheckingKeyFilter processMutablePointerEvent
+INFO: Updated usage for (z59vuwzfFDosPhRi2hikmthvyptYMn65oLu19FAeAYh1AVDHQj14vNh, z59vuwzfFDoquHqcFCrUQX95SotstmXJpEVkbFWGeoeEub4Af7Epi16) from 28971, adding 4788
+Nov 14, 2025 12:33:35 AM peergos.server.net.StorageHandler handle
+INFO: DHT Handler handled champ/get/bulk query in: 1 mS z59vuwzfFDosPhRi2hikmthvyptYMn65oLu19FAeAYh1AVDHQj14vNh
+Nov 14, 2025 12:33:35 AM peergos.server.net.StorageHandler handle
+INFO: DHT Handler handled champ/get/bulk query in: 1 mS z59vuwzfFDosPhRi2hikmthvyptYMn65oLu19FAeAYh1AVDHQj14vNh
+Nov 14, 2025 12:33:35 AM peergos.server.net.StorageHandler handle
+INFO: DHT Handler handled champ/get/bulk query in: 1 mS z59vuwzfFDosPhRi2hikmthvyptYMn65oLu19FAeAYh1AVDHQj14vNh
+Nov 14, 2025 12:33:35 AM peergos.server.net.StorageHandler handle
+INFO: DHT Handler handled champ/get/bulk query in: 0 mS z59vuwzfFDosPhRi2hikmthvyptYMn65oLu19FAeAYh1AVDHQj14vNh
+Nov 14, 2025 12:33:35 AM peergos.shared.user.UserContext lambda$time$0
+INFO: Get friend's entry points took 2ms
+Nov 14, 2025 12:33:35 AM peergos.shared.user.UserContext lambda$time$0
+INFO: Creating filetree took 5ms
+Nov 14, 2025 12:33:35 AM peergos.server.net.StorageHandler handle
+INFO: DHT Handler handled transaction/start query in: 0 mS z59vuwzfFDosPhRi2hikmthvyptYMn65oLu19FAeAYh1AVDHQj14vNh
+Nov 14, 2025 12:33:35 AM peergos.server.net.StorageHandler handle
+INFO: DHT Handler handled block/put query in: 4 mS z59vuwzfFDosPhRi2hikmthvyptYMn65oLu19FAeAYh1AVDHQj14vNh
+Nov 14, 2025 12:33:35 AM peergos.server.space.SpaceCheckingKeyFilter processMutablePointerEvent
+INFO: Calculating change in used space for (z59vuwzfFDosPhRi2hikmthvyptYMn65oLu19FAeAYh1AVDHQj14vNh, z59vuwzfFDosPhRi2hikmthvyptYMn65oLu19FAeAYh1AVDHQj14vNh) took 0mS
+Nov 14, 2025 12:33:35 AM peergos.server.net.MutationHandler handle
+INFO: Mutable pointers server handled setPointer request in: 13 mS
+Nov 14, 2025 12:33:35 AM peergos.server.net.StorageHandler handle
+INFO: DHT Handler handled transaction/close query in: 0 mS z59vuwzfFDosPhRi2hikmthvyptYMn65oLu19FAeAYh1AVDHQj14vNh
+Nov 14, 2025 12:33:35 AM peergos.server.net.CoreNodeHandler handle
+INFO: Corenode server handled getChain request in: 0 mS
+Nov 14, 2025 12:33:35 AM peergos.server.space.SpaceCheckingKeyFilter processMutablePointerEvent
+INFO: Calculating change in used space for (z59vuwzfFDosPhRi2hikmthvyptYMn65oLu19FAeAYh1AVDHQj14vNh, z59vuwzfFDosV6nQ3TKnq9WUpZp7Zuc7R68SuMwaNaDYzJpnMt1YKYR) took 0mS
+Nov 14, 2025 12:33:35 AM peergos.server.space.SpaceCheckingKeyFilter processMutablePointerEvent
+INFO: Updated usage for (z59vuwzfFDosPhRi2hikmthvyptYMn65oLu19FAeAYh1AVDHQj14vNh, z59vuwzfFDosV6nQ3TKnq9WUpZp7Zuc7R68SuMwaNaDYzJpnMt1YKYR) from 0, adding 462
+Nov 14, 2025 12:33:35 AM peergos.server.space.SpaceCheckingKeyFilter processMutablePointerEvent
+INFO: Updated usage for (z59vuwzfFDosPhRi2hikmthvyptYMn65oLu19FAeAYh1AVDHQj14vNh, z59vuwzfFDosPhRi2hikmthvyptYMn65oLu19FAeAYh1AVDHQj14vNh) from 2058, adding 172
+Nov 14, 2025 12:33:35 AM peergos.shared.user.fs.FileWrapper overwriteSection
+INFO: Overwriting section [0, 106] of: .keystore
+Nov 14, 2025 12:33:35 AM peergos.shared.user.fs.FileWrapper lambda$overwriteSection$13
+INFO: ********** Writing to chunk at mapkey: ebc3a934b853bcbccd2cb34b7167f9d44d90f0c89f67fd8e9e80b4acedd29842 next: 24614d970e826ca9db419c8160b1d11b2bc3aeb4a9a2bb7cc5187c1374e69978
+Nov 14, 2025 12:33:35 AM peergos.server.net.StorageHandler handle
+INFO: DHT Handler handled transaction/start query in: 0 mS z59vuwzfFDosPhRi2hikmthvyptYMn65oLu19FAeAYh1AVDHQj14vNh
+Nov 14, 2025 12:33:35 AM peergos.server.net.StorageHandler handle
+INFO: DHT Handler handled block/put query in: 5 mS z59vuwzfFDosPhRi2hikmthvyptYMn65oLu19FAeAYh1AVDHQj14vNh
+Nov 14, 2025 12:33:35 AM peergos.server.net.StorageHandler handle
+INFO: DHT Handler handled block/put query in: 5 mS z59vuwzfFDosPhRi2hikmthvyptYMn65oLu19FAeAYh1AVDHQj14vNh
+Nov 14, 2025 12:33:35 AM peergos.server.net.StorageHandler handle
+INFO: DHT Handler handled block/put query in: 6 mS z59vuwzfFDosPhRi2hikmthvyptYMn65oLu19FAeAYh1AVDHQj14vNh
+Nov 14, 2025 12:33:35 AM peergos.server.net.MutationHandler handle
+INFO: Mutable pointers server handled setPointer request in: 8 mS
+Nov 14, 2025 12:33:35 AM peergos.server.space.SpaceCheckingKeyFilter processMutablePointerEvent
+INFO: Calculating change in used space for (z59vuwzfFDosPhRi2hikmthvyptYMn65oLu19FAeAYh1AVDHQj14vNh, z59vuwzfFDoquHqcFCrUQX95SotstmXJpEVkbFWGeoeEub4Af7Epi16) took 0mS
+Nov 14, 2025 12:33:35 AM peergos.server.net.StorageHandler handle
+INFO: DHT Handler handled transaction/close query in: 1 mS z59vuwzfFDosPhRi2hikmthvyptYMn65oLu19FAeAYh1AVDHQj14vNh
+Nov 14, 2025 12:33:35 AM peergos.server.space.SpaceCheckingKeyFilter processMutablePointerEvent
+INFO: Updated usage for (z59vuwzfFDosPhRi2hikmthvyptYMn65oLu19FAeAYh1AVDHQj14vNh, z59vuwzfFDoquHqcFCrUQX95SotstmXJpEVkbFWGeoeEub4Af7Epi16) from 33759, adding 96
+Nov 14, 2025 12:33:35 AM peergos.server.net.StorageHandler handle
+INFO: DHT Handler handled champ/get/bulk query in: 1 mS z59vuwzfFDosPhRi2hikmthvyptYMn65oLu19FAeAYh1AVDHQj14vNh
+Nov 14, 2025 12:33:35 AM peergos.server.net.StorageHandler handle
+INFO: DHT Handler handled transaction/start query in: 0 mS z59vuwzfFDosPhRi2hikmthvyptYMn65oLu19FAeAYh1AVDHQj14vNh
+Nov 14, 2025 12:33:35 AM peergos.server.net.StorageHandler handle
+INFO: DHT Handler handled block/put query in: 5 mS z59vuwzfFDosPhRi2hikmthvyptYMn65oLu19FAeAYh1AVDHQj14vNh
+Nov 14, 2025 12:33:35 AM peergos.server.net.StorageHandler handle
+INFO: DHT Handler handled block/put query in: 5 mS z59vuwzfFDosPhRi2hikmthvyptYMn65oLu19FAeAYh1AVDHQj14vNh
+Nov 14, 2025 12:33:35 AM peergos.server.net.StorageHandler handle
+INFO: DHT Handler handled block/put query in: 5 mS z59vuwzfFDosPhRi2hikmthvyptYMn65oLu19FAeAYh1AVDHQj14vNh
+Nov 14, 2025 12:33:35 AM peergos.server.net.StorageHandler handle
+INFO: DHT Handler handled block/put query in: 6 mS z59vuwzfFDosPhRi2hikmthvyptYMn65oLu19FAeAYh1AVDHQj14vNh
+Nov 14, 2025 12:33:35 AM peergos.server.net.MutationHandler handle
+INFO: Mutable pointers server handled setPointer request in: 8 mS
+Nov 14, 2025 12:33:35 AM peergos.server.space.SpaceCheckingKeyFilter processMutablePointerEvent
+INFO: Calculating change in used space for (z59vuwzfFDosPhRi2hikmthvyptYMn65oLu19FAeAYh1AVDHQj14vNh, z59vuwzfFDoquHqcFCrUQX95SotstmXJpEVkbFWGeoeEub4Af7Epi16) took 0mS
+Nov 14, 2025 12:33:35 AM peergos.server.net.StorageHandler handle
+INFO: DHT Handler handled transaction/close query in: 1 mS z59vuwzfFDosPhRi2hikmthvyptYMn65oLu19FAeAYh1AVDHQj14vNh
+Nov 14, 2025 12:33:35 AM peergos.server.space.SpaceCheckingKeyFilter processMutablePointerEvent
+INFO: Updated usage for (z59vuwzfFDosPhRi2hikmthvyptYMn65oLu19FAeAYh1AVDHQj14vNh, z59vuwzfFDoquHqcFCrUQX95SotstmXJpEVkbFWGeoeEub4Af7Epi16) from 33855, adding 4789
+Nov 14, 2025 12:33:35 AM peergos.server.net.StorageHandler handle
+INFO: DHT Handler handled champ/get/bulk query in: 1 mS z59vuwzfFDosPhRi2hikmthvyptYMn65oLu19FAeAYh1AVDHQj14vNh
+Nov 14, 2025 12:33:35 AM peergos.server.net.StorageHandler handle
+INFO: DHT Handler handled champ/get/bulk query in: 1 mS z59vuwzfFDosPhRi2hikmthvyptYMn65oLu19FAeAYh1AVDHQj14vNh
+Nov 14, 2025 12:33:35 AM peergos.server.net.StorageHandler handle
+INFO: DHT Handler handled transaction/start query in: 0 mS z59vuwzfFDosPhRi2hikmthvyptYMn65oLu19FAeAYh1AVDHQj14vNh
+Nov 14, 2025 12:33:35 AM peergos.server.net.StorageHandler handle
+INFO: DHT Handler handled block/put query in: 6 mS z59vuwzfFDosPhRi2hikmthvyptYMn65oLu19FAeAYh1AVDHQj14vNh
+Nov 14, 2025 12:33:35 AM peergos.server.net.StorageHandler handle
+INFO: DHT Handler handled block/put query in: 6 mS z59vuwzfFDosPhRi2hikmthvyptYMn65oLu19FAeAYh1AVDHQj14vNh
+Nov 14, 2025 12:33:35 AM peergos.server.net.StorageHandler handle
+INFO: DHT Handler handled block/put query in: 6 mS z59vuwzfFDosPhRi2hikmthvyptYMn65oLu19FAeAYh1AVDHQj14vNh
+Nov 14, 2025 12:33:35 AM peergos.server.space.SpaceCheckingKeyFilter processMutablePointerEvent
+INFO: Calculating change in used space for (z59vuwzfFDosPhRi2hikmthvyptYMn65oLu19FAeAYh1AVDHQj14vNh, z59vuwzfFDosPhRi2hikmthvyptYMn65oLu19FAeAYh1AVDHQj14vNh) took 0mS
+Nov 14, 2025 12:33:35 AM peergos.server.net.MutationHandler handle
+INFO: Mutable pointers server handled setPointer request in: 13 mS
+Nov 14, 2025 12:33:35 AM peergos.server.net.StorageHandler handle
+INFO: DHT Handler handled transaction/close query in: 0 mS z59vuwzfFDosPhRi2hikmthvyptYMn65oLu19FAeAYh1AVDHQj14vNh
+Nov 14, 2025 12:33:35 AM peergos.server.space.SpaceCheckingKeyFilter processMutablePointerEvent
+INFO: Updated usage for (z59vuwzfFDosPhRi2hikmthvyptYMn65oLu19FAeAYh1AVDHQj14vNh, z59vuwzfFDosPhRi2hikmthvyptYMn65oLu19FAeAYh1AVDHQj14vNh) from 2230, adding 378
+Nov 14, 2025 12:33:35 AM peergos.server.net.StorageHandler handle
+INFO: DHT Handler handled champ/get/bulk query in: 0 mS z59vuwzfFDosPhRi2hikmthvyptYMn65oLu19FAeAYh1AVDHQj14vNh
+Nov 14, 2025 12:33:35 AM peergos.server.net.StorageHandler handle
+INFO: DHT Handler handled transaction/start query in: 0 mS z59vuwzfFDosPhRi2hikmthvyptYMn65oLu19FAeAYh1AVDHQj14vNh
+Nov 14, 2025 12:33:35 AM peergos.server.net.StorageHandler handle
+INFO: DHT Handler handled block/put query in: 5 mS z59vuwzfFDosPhRi2hikmthvyptYMn65oLu19FAeAYh1AVDHQj14vNh
+Nov 14, 2025 12:33:35 AM peergos.server.net.StorageHandler handle
+INFO: DHT Handler handled block/put query in: 5 mS z59vuwzfFDosPhRi2hikmthvyptYMn65oLu19FAeAYh1AVDHQj14vNh
+Nov 14, 2025 12:33:35 AM peergos.server.net.StorageHandler handle
+INFO: DHT Handler handled block/put query in: 6 mS z59vuwzfFDosPhRi2hikmthvyptYMn65oLu19FAeAYh1AVDHQj14vNh
+Nov 14, 2025 12:33:35 AM peergos.server.net.StorageHandler handle
+INFO: DHT Handler handled block/put query in: 6 mS z59vuwzfFDosPhRi2hikmthvyptYMn65oLu19FAeAYh1AVDHQj14vNh
+Nov 14, 2025 12:33:35 AM peergos.server.net.MutationHandler handle
+INFO: Mutable pointers server handled setPointer request in: 8 mS
+Nov 14, 2025 12:33:35 AM peergos.server.space.SpaceCheckingKeyFilter processMutablePointerEvent
+INFO: Calculating change in used space for (z59vuwzfFDosPhRi2hikmthvyptYMn65oLu19FAeAYh1AVDHQj14vNh, z59vuwzfFDoquHqcFCrUQX95SotstmXJpEVkbFWGeoeEub4Af7Epi16) took 0mS
+Nov 14, 2025 12:33:35 AM peergos.server.net.StorageHandler handle
+INFO: DHT Handler handled transaction/close query in: 1 mS z59vuwzfFDosPhRi2hikmthvyptYMn65oLu19FAeAYh1AVDHQj14vNh
+Nov 14, 2025 12:33:35 AM peergos.server.space.SpaceCheckingKeyFilter processMutablePointerEvent
+INFO: Updated usage for (z59vuwzfFDosPhRi2hikmthvyptYMn65oLu19FAeAYh1AVDHQj14vNh, z59vuwzfFDoquHqcFCrUQX95SotstmXJpEVkbFWGeoeEub4Af7Epi16) from 38644, adding 4789
+Nov 14, 2025 12:33:35 AM peergos.server.net.StorageHandler handle
+INFO: DHT Handler handled champ/get/bulk query in: 0 mS z59vuwzfFDosPhRi2hikmthvyptYMn65oLu19FAeAYh1AVDHQj14vNh
+Nov 14, 2025 12:33:35 AM peergos.server.net.StorageHandler handle
+INFO: DHT Handler handled champ/get/bulk query in: 1 mS z59vuwzfFDosPhRi2hikmthvyptYMn65oLu19FAeAYh1AVDHQj14vNh
+Nov 14, 2025 12:33:35 AM peergos.server.net.StorageHandler handle
+INFO: DHT Handler handled champ/get/bulk query in: 0 mS z59vuwzfFDosPhRi2hikmthvyptYMn65oLu19FAeAYh1AVDHQj14vNh
+Nov 14, 2025 12:33:35 AM peergos.server.net.StorageHandler handle
+INFO: DHT Handler handled transaction/start query in: 0 mS z59vuwzfFDosPhRi2hikmthvyptYMn65oLu19FAeAYh1AVDHQj14vNh
+Nov 14, 2025 12:33:35 AM peergos.server.net.StorageHandler handle
+INFO: DHT Handler handled block/put query in: 4 mS z59vuwzfFDosPhRi2hikmthvyptYMn65oLu19FAeAYh1AVDHQj14vNh
+Nov 14, 2025 12:33:35 AM peergos.server.net.StorageHandler handle
+INFO: DHT Handler handled block/put query in: 4 mS z59vuwzfFDosPhRi2hikmthvyptYMn65oLu19FAeAYh1AVDHQj14vNh
+Nov 14, 2025 12:33:35 AM peergos.server.net.StorageHandler handle
+INFO: DHT Handler handled block/put query in: 5 mS z59vuwzfFDosPhRi2hikmthvyptYMn65oLu19FAeAYh1AVDHQj14vNh
+Nov 14, 2025 12:33:35 AM peergos.server.net.StorageHandler handle
+INFO: DHT Handler handled block/put query in: 5 mS z59vuwzfFDosPhRi2hikmthvyptYMn65oLu19FAeAYh1AVDHQj14vNh
+Nov 14, 2025 12:33:35 AM peergos.server.net.MutationHandler handle
+INFO: Mutable pointers server handled setPointer request in: 8 mS
+Nov 14, 2025 12:33:35 AM peergos.server.space.SpaceCheckingKeyFilter processMutablePointerEvent
+INFO: Calculating change in used space for (z59vuwzfFDosPhRi2hikmthvyptYMn65oLu19FAeAYh1AVDHQj14vNh, z59vuwzfFDoquHqcFCrUQX95SotstmXJpEVkbFWGeoeEub4Af7Epi16) took 0mS
+Nov 14, 2025 12:33:35 AM peergos.server.net.StorageHandler handle
+INFO: DHT Handler handled transaction/close query in: 0 mS z59vuwzfFDosPhRi2hikmthvyptYMn65oLu19FAeAYh1AVDHQj14vNh
+Nov 14, 2025 12:33:35 AM peergos.server.space.SpaceCheckingKeyFilter processMutablePointerEvent
+INFO: Updated usage for (z59vuwzfFDosPhRi2hikmthvyptYMn65oLu19FAeAYh1AVDHQj14vNh, z59vuwzfFDoquHqcFCrUQX95SotstmXJpEVkbFWGeoeEub4Af7Epi16) from 43433, adding 4821
+Nov 14, 2025 12:33:35 AM peergos.server.net.StorageHandler handle
+INFO: DHT Handler handled champ/get/bulk query in: 1 mS z59vuwzfFDosPhRi2hikmthvyptYMn65oLu19FAeAYh1AVDHQj14vNh
+Nov 14, 2025 12:33:35 AM peergos.server.net.StorageHandler handle
+INFO: DHT Handler handled transaction/start query in: 0 mS z59vuwzfFDosPhRi2hikmthvyptYMn65oLu19FAeAYh1AVDHQj14vNh
+Nov 14, 2025 12:33:35 AM peergos.server.net.StorageHandler handle
+INFO: DHT Handler handled block/put query in: 5 mS z59vuwzfFDosPhRi2hikmthvyptYMn65oLu19FAeAYh1AVDHQj14vNh
+Nov 14, 2025 12:33:35 AM peergos.server.net.StorageHandler handle
+INFO: DHT Handler handled block/put query in: 6 mS z59vuwzfFDosPhRi2hikmthvyptYMn65oLu19FAeAYh1AVDHQj14vNh
+Nov 14, 2025 12:33:35 AM peergos.server.net.StorageHandler handle
+INFO: DHT Handler handled block/put query in: 6 mS z59vuwzfFDosPhRi2hikmthvyptYMn65oLu19FAeAYh1AVDHQj14vNh
+Nov 14, 2025 12:33:35 AM peergos.server.space.SpaceCheckingKeyFilter processMutablePointerEvent
+INFO: Calculating change in used space for (z59vuwzfFDosPhRi2hikmthvyptYMn65oLu19FAeAYh1AVDHQj14vNh, z59vuwzfFDosPhRi2hikmthvyptYMn65oLu19FAeAYh1AVDHQj14vNh) took 0mS
+Nov 14, 2025 12:33:35 AM peergos.server.net.MutationHandler handle
+INFO: Mutable pointers server handled setPointer request in: 12 mS
+Nov 14, 2025 12:33:35 AM peergos.server.net.StorageHandler handle
+INFO: DHT Handler handled transaction/close query in: 0 mS z59vuwzfFDosPhRi2hikmthvyptYMn65oLu19FAeAYh1AVDHQj14vNh
+Nov 14, 2025 12:33:35 AM peergos.server.space.SpaceCheckingKeyFilter processMutablePointerEvent
+INFO: Updated usage for (z59vuwzfFDosPhRi2hikmthvyptYMn65oLu19FAeAYh1AVDHQj14vNh, z59vuwzfFDosPhRi2hikmthvyptYMn65oLu19FAeAYh1AVDHQj14vNh) from 2608, adding 237
